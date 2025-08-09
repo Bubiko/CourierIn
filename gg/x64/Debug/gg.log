@@ -1,0 +1,9 @@
+﻿  Courier.cpp
+E:\ProstiiVSCODE\gg\gg\Courier.cpp(40,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+E:\ProstiiVSCODE\gg\gg\Courier.cpp(46,95): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  main.cpp
+  UI.cpp
+  Generating Code...
+  gg.vcxproj -> E:\ProstiiVSCODE\gg\x64\Debug\gg.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
